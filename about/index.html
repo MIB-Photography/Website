@@ -98,7 +98,7 @@ lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=function(){
 lb.addEventListener('click',function(e){if(e.target===lb)close()});
 document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
 var sx=0;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))})}
-var f=document.getElementById('enq');if(f){if(location.hash==='#offer')document.getElementById('type').value='December offer';
+var f=document.getElementById('enq');if(f){if(location.hash==='#offer')document.getElementById('type').value='January offer';
 f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f),body='Name: '+d.get('name')+'\nPhone: '+d.get('phone')+'\nType: '+d.get('type')+'\nDate: '+d.get('date')+'\n\n'+d.get('msg');
 location.href='mailto:hello@mibphotography.uk?subject='+encodeURIComponent('Enquiry: '+d.get('type'))+'&body='+encodeURIComponent(body)})}})();
 ;(function(){
